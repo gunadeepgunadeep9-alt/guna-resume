@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 4670 >> stream
+BT /F2 21 Tf 0.04 0.09 0.18 rg 1 0 0 1 50 762 Tm (E T GUNADEEP) Tj ET
+BT /F1 10 Tf 0.22 0.30 0.42 rg 1 0 0 1 50 741 Tm (B.Tech AIML Student  |  Aspiring AI Engineer  |  Web Developer  |  Programmer) Tj ET
+BT /F1 9.2 Tf 0.30 0.38 0.48 rg 1 0 0 1 50 726 Tm (Bengaluru, Karnataka, India   |   +91 8639299339   |   gunadeeph9@gmail.com) Tj ET
+BT /F1 9.2 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 713.5 Tm (GitHub: github.com/gunadeepgunadeep9-alt   |   LinkedIn: linkedin.com/in/et-gunadeep-aa43) Tj ET
+BT /F2 11 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 695.5 Tm (PROFILE SUMMARY) Tj ET
+0.82 0.86 0.92 RG 0.8 w 50 690.5 m 562 690.5 l S
+BT /F1 9.5 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 677.5 Tm (Passionate B.Tech student specializing in Artificial Intelligence and Machine Learning at REVA University,) Tj ET
+BT /F1 9.5 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 665 Tm (Bengaluru. Focused on Artificial Intelligence, Machine Learning, Web Development, and Software Development.) Tj ET
+BT /F1 9.5 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 652.5 Tm (Continuously improving technical skills through academic learning, hands-on projects, and practical development.) Tj ET
+BT /F2 11 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 633.5 Tm (EDUCATION) Tj ET
+0.82 0.86 0.92 RG 0.8 w 50 628.5 m 562 628.5 l S
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 615.5 Tm (Bachelor of Technology \(B.Tech\) - Artificial Intelligence and Machine Learning \(AIML\)) Tj ET
+BT /F1 9.2 Tf 0.32 0.40 0.50 rg 1 0 0 1 50 603.5 Tm (REVA University, Bengaluru, Karnataka   |   Currently Pursuing) Tj ET
+BT /F2 9.5 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 589 Tm (Intermediate \(Pre-University\)  -  Narayana College, Hindupur, Andhra Pradesh) Tj ET
+BT /F2 9.5 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 575.5 Tm (10th Standard  -  Panchajanya School, Hindupur, Andhra Pradesh) Tj ET
+BT /F2 11 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 556.5 Tm (TECHNICAL SKILLS) Tj ET
+0.82 0.86 0.92 RG 0.8 w 50 551.5 m 562 551.5 l S
+BT /F1 9.3 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 538.5 Tm (Programming Languages: Python, C Programming, JavaScript   |   Web Development: HTML, CSS, JavaScript, React.js) Tj ET
+BT /F1 9.3 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 525.5 Tm (Database: SQL, MySQL, Supabase   |   Tools & Platforms: Git, GitHub, VS Code, Vercel) Tj ET
+BT /F1 9.3 Tf 0.15 0.20 0.28 rg 1 0 0 1 50 512.5 Tm (AI & Technology: Artificial Intelligence, Machine Learning, Internet of Things \(IoT\)) Tj ET
+BT /F2 11 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 493.5 Tm (PROJECTS) Tj ET
+0.82 0.86 0.92 RG 0.8 w 50 488.5 m 562 488.5 l S
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 475.5 Tm (AquaSense AI - AI and IoT-Based Smart Water Quality Monitoring System) Tj ET
+BT /F1 8.8 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 463.5 Tm (Stack: React.js, TypeScript, Supabase, Recharts, AI & IoT  |  github.com/gunadeepgunadeep9-alt/aquasense-ai3) Tj ET
+BT /F1 9.2 Tf 0.18 0.24 0.32 rg 1 0 0 1 58 451.5 Tm (- Monitors water pH, turbidity, temperature, and TDS with intelligent analysis, alerts, and data visualization.) Tj ET
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 437 Tm (Campus Facility Finder - Smart Campus Navigation & Facility Discovery Platform) Tj ET
+BT /F1 8.8 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 425 Tm (Stack: React.js, TypeScript, Supabase, Leaflet, Tailwind CSS  |  campus-facility-finder-alpha.vercel.app) Tj ET
+BT /F1 9.2 Tf 0.18 0.24 0.32 rg 1 0 0 1 58 413 Tm (- Interactive campus map, facility search, walking directions, QR location links, and role-based workspaces.) Tj ET
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 398.5 Tm (Study Desk - College Study Planner Web Application) Tj ET
+BT /F1 8.8 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 386.5 Tm (Stack: HTML, CSS, JavaScript, Vite  |  github.com/gunadeepgunadeep9-alt/study-desk) Tj ET
+BT /F1 9.2 Tf 0.18 0.24 0.32 rg 1 0 0 1 58 374.5 Tm (- Task CRUD, subject/status filters, search, priority sorting, cards/table views, and completion rate analytics.) Tj ET
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 360 Tm (Restaurant Booking System) Tj ET
+BT /F1 8.8 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 348 Tm (Stack: React.js, React Router, JavaScript, CSS  |  github.com/gunadeepgunadeep9-alt/restaurant-booking) Tj ET
+BT /F1 9.2 Tf 0.18 0.24 0.32 rg 1 0 0 1 58 336 Tm (- Multi-page restaurant browsing, table reservation workflow, and booking history interface.) Tj ET
+BT /F2 9.8 Tf 0.08 0.12 0.20 rg 1 0 0 1 50 321.5 Tm (Personal Development Projects \(Gunadeep- & Public GitHub Work\)) Tj ET
+BT /F1 8.8 Tf 0.09 0.35 0.72 rg 1 0 0 1 50 309.5 Tm (Stack: React.js, TypeScript, C Programming, HTML, CSS  |  github.com/gunadeepgunadeep9-alt/Gunadeep-) Tj ET
+BT /F1 9.2 Tf 0.18 0.24 0.32 rg 1 0 0 1 58 297.5 Tm (- Modular web interfaces, C programming projects, and Vercel-deployed portfolio builds.) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+5118
+%%EOF
