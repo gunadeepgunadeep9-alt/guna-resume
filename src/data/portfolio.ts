@@ -61,8 +61,11 @@ export interface AchievementEntry {
 export const PERSONAL_INFO = {
   name: 'E T Gunadeep',
   brandMark: 'ET GUNADEEP',
+  initials: 'ET',
   shortTitle: 'B.Tech AIML Student | Aspiring AI Engineer | Developer',
-  fullTitle: 'B.Tech AIML Student | Aspiring AI Engineer | Web Developer | Programmer',
+  fullTitle: 'B.Tech AIML Student | Aspiring AI Engineer | Web Developer',
+  heroIntro:
+    'Passionate about Artificial Intelligence, Machine Learning, and building innovative technology solutions.',
   tagline: 'Building Intelligent Solutions Through Technology.',
   footerQuote: 'Passionate about AI, technology, and building innovative solutions.',
   phone: '8639299339',
@@ -74,7 +77,7 @@ export const PERSONAL_INFO = {
   linkedin: 'https://www.linkedin.com/in/et-gunadeep-aa43',
   resumePath: '/ET_Gunadeep_Resume.pdf',
   resumeFileName: 'ET_Gunadeep_Resume.pdf',
-  heroImage: '/src/assets/images/hero_engineer_portrait_1796874954155.jpg',
+  profilePhotoPath: '/images/gunadeep-profile.webp',
 };
 
 export const NAV_LINKS = [
@@ -91,8 +94,8 @@ export const NAV_LINKS = [
 export const ABOUT_PARAGRAPHS = [
   "Hello! I'm E T Gunadeep, a passionate B.Tech student specializing in Artificial Intelligence and Machine Learning at REVA University, Bengaluru.",
   'I am interested in Artificial Intelligence, Machine Learning, Web Development, and Software Development.',
-  'I enjoy learning new technologies, solving programming problems, and building practical projects that solve real-world problems.',
-  'I continuously improve my technical skills through academic learning, hands-on projects, and practical development.',
+  'I enjoy learning new technologies, solving programming problems, and developing practical projects that solve real-world problems.',
+  'I continuously improve my technical knowledge through academic learning, hands-on projects, and practical development.',
   'My goal is to become a skilled AI engineer and develop innovative technology solutions.',
 ];
 
@@ -271,7 +274,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'development-projects',
-    title: 'Personal Development Projects',
+    title: 'Development Projects',
     subtitle: 'Portfolio Architecture, C Programming & Web Builds',
     category: 'Software & UI',
     image: '/src/assets/images/project_dev_engineering_1796874797978.jpg',

@@ -6,17 +6,17 @@ export function EducationSection() {
   return (
     <section
       id="education"
-      className="border-b border-slate-800/70 bg-[#070F1F]/60 py-20 sm:py-28"
+      className="border-b border-[#DBEAFE] bg-[#F0F8FF] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs font-medium tracking-[0.1em] text-[#22D3EE] tabular-nums">
+          <p className="font-mono text-xs font-medium tracking-[0.1em] text-[#2563EB] tabular-nums">
             02 · Academic Journey
           </p>
-          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Education
+          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
+            My Education
           </h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-slate-400 sm:text-base">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#64748B] sm:text-base">
             Foundational schooling in Hindupur leading into undergraduate specialization in
             Artificial Intelligence and Machine Learning in Bengaluru.
           </p>
@@ -26,10 +26,10 @@ export function EducationSection() {
         <div className="relative mt-12 pl-7 sm:pl-10">
           <div
             aria-hidden="true"
-            className="absolute top-2 bottom-2 left-[11px] w-px bg-gradient-to-b from-[#22D3EE] via-[#2563EB]/60 to-slate-800 sm:left-[15px]"
+            className="absolute top-2 bottom-2 left-[11px] w-px bg-gradient-to-b from-[#2563EB] via-[#38BDF8] to-[#BAE6FD] sm:left-[15px]"
           />
 
-          <ol className="space-y-8">
+          <ol className="space-y-7">
             {EDUCATION_TIMELINE.map((item, idx) => {
               const isCurrent = item.status === 'Currently Pursuing';
               return (
@@ -50,41 +50,47 @@ export function EducationSection() {
                     aria-hidden="true"
                     className={`absolute -left-7 top-6 flex h-6 w-6 items-center justify-center rounded-full border sm:-left-10 sm:h-8 sm:w-8 ${
                       isCurrent
-                        ? 'border-[#22D3EE] bg-[#07182E] text-[#22D3EE]'
-                        : 'border-slate-700 bg-[#0A1324] text-slate-400'
+                        ? 'border-[#2563EB] bg-[#2563EB] text-white shadow-sm'
+                        : 'border-[#7DD3FC] bg-white text-[#2563EB]'
                     }`}
                   >
                     <GraduationCap className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </span>
 
-                  <div className="surface-glass rounded-2xl p-6 sm:p-8">
+                  <div className="surface-glass-interactive rounded-2xl p-6 sm:p-8">
                     <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
-                      <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-400">
-                        <span className="font-mono text-[#22D3EE] tabular-nums">{item.index}</span>
+                      <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-[#64748B]">
+                        <span className="font-mono font-semibold text-[#2563EB] tabular-nums">
+                          {item.index}
+                        </span>
                         <span aria-hidden="true">·</span>
                         <span>{item.level}</span>
                         <span aria-hidden="true">·</span>
-                        <span className={isCurrent ? 'text-cyan-300 font-semibold' : 'text-slate-400'}>
+                        <span
+                          className={
+                            isCurrent ? 'font-semibold text-[#2563EB]' : 'text-[#64748B]'
+                          }
+                        >
                           {item.status}
                         </span>
                       </div>
 
-                      <div className="inline-flex items-center gap-1.5 text-xs text-slate-400">
-                        <MapPin className="h-3.5 w-3.5 text-slate-500" />
+                      <div className="inline-flex items-center gap-1.5 text-xs text-[#64748B]">
+                        <MapPin className="h-3.5 w-3.5 text-[#38BDF8]" />
                         <span>{item.location}</span>
                       </div>
                     </div>
 
-                    <h3 className="mt-3 font-display text-xl font-bold text-white sm:text-2xl">
+                    <h3 className="mt-3 font-display text-xl font-bold text-[#0F172A] sm:text-2xl">
                       {item.degree}
                     </h3>
 
-                    <p className="mt-1 text-base font-medium text-slate-200">{item.institution}</p>
+                    <p className="mt-1 text-base font-medium text-[#334155]">{item.institution}</p>
 
                     {item.specialization && (
-                      <p className="mt-3 border-t border-slate-800/80 pt-3 text-sm text-slate-300">
-                        <span className="text-slate-400">Specialization: </span>
-                        <span className="font-medium text-cyan-200">{item.specialization}</span>
+                      <p className="mt-3 border-t border-[#DBEAFE] pt-3 text-sm text-[#475569]">
+                        <span className="text-[#64748B]">Specialization: </span>
+                        <span className="font-semibold text-[#2563EB]">{item.specialization}</span>
                       </p>
                     )}
                   </div>

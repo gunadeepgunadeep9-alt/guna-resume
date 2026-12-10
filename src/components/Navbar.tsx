@@ -9,7 +9,7 @@ export function Navbar() {
 
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(window.scrollY > 24);
+      setScrolled(window.scrollY > 18);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -56,19 +56,27 @@ export function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-40 w-full transition-colors duration-200 ${
+      className={`sticky top-0 z-40 w-full border-b transition-all duration-200 ${
         scrolled
-          ? 'bg-[#050B16]/90 backdrop-blur-md border-b border-slate-800/80'
-          : 'bg-[#050B16]/65 backdrop-blur-sm border-b border-transparent'
+          ? 'border-[#DBEAFE] bg-white/95 shadow-[0_8px_24px_-16px_rgba(37,99,235,0.2)] backdrop-blur-md'
+          : 'border-[#DBEAFE]/70 bg-white/85 backdrop-blur-sm'
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5 sm:px-8">
         <a
           href="#home"
           onClick={() => handleNavClick('home')}
-          className="font-display text-base font-bold tracking-[0.06em] text-white whitespace-nowrap shrink-0 transition-colors hover:text-[#22D3EE]"
+          className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
         >
-          {PERSONAL_INFO.brandMark}
+          <span
+            aria-hidden="true"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#2563EB] to-[#38BDF8] font-display text-xs font-bold tracking-wider text-white shadow-sm"
+          >
+            {PERSONAL_INFO.initials}
+          </span>
+          <span className="font-display text-base font-bold tracking-[0.05em] text-[#0F172A] transition-colors group-hover:text-[#2563EB]">
+            {PERSONAL_INFO.brandMark}
+          </span>
         </a>
 
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6">
@@ -80,13 +88,13 @@ export function Navbar() {
                 href={link.href}
                 onClick={() => handleNavClick(link.id)}
                 className={`relative py-1 text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150 ${
-                  isActive ? 'text-white' : 'text-slate-400 hover:text-slate-100'
+                  isActive ? 'text-[#2563EB]' : 'text-[#64748B] hover:text-[#0F172A]'
                 }`}
               >
                 {link.label}
                 <span
                   aria-hidden="true"
-                  className={`absolute inset-x-0 -bottom-0.5 h-[1.5px] bg-[#22D3EE] transition-opacity duration-150 ${
+                  className={`absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full bg-[#2563EB] transition-opacity duration-150 ${
                     isActive ? 'opacity-100' : 'opacity-0'
                   }`}
                 />
@@ -99,7 +107,7 @@ export function Navbar() {
           <a
             href={PERSONAL_INFO.resumePath}
             download={PERSONAL_INFO.resumeFileName}
-            className="hidden sm:inline-flex items-center justify-center rounded-lg bg-[#2563EB] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#3B82F6]"
+            className="hidden sm:inline-flex items-center justify-center rounded-lg bg-[#2563EB] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 shadow-sm transition-colors duration-150 hover:bg-[#1D4ED8]"
           >
             Download Resume
           </a>
@@ -110,7 +118,7 @@ export function Navbar() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation"
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-800 bg-[#0B1528] text-slate-200 transition-colors hover:border-slate-700 hover:text-white lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#DBEAFE] bg-[#F0F8FF] text-[#0F172A] transition-colors hover:border-[#7DD3FC] hover:text-[#2563EB] lg:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -120,7 +128,7 @@ export function Navbar() {
       {mobileOpen && (
         <div
           id="mobile-navigation"
-          className="border-b border-slate-800 bg-[#071020]/98 backdrop-blur-lg lg:hidden"
+          className="border-b border-[#DBEAFE] bg-white/98 backdrop-blur-lg lg:hidden"
         >
           <nav aria-label="Mobile navigation" className="mx-auto flex max-w-6xl flex-col px-5 py-4">
             {NAV_LINKS.map((link) => {
@@ -130,12 +138,12 @@ export function Navbar() {
                   key={link.id}
                   href={link.href}
                   onClick={() => handleNavClick(link.id)}
-                  className={`flex min-h-[44px] items-center justify-between border-b border-slate-800/60 text-sm font-medium last:border-b-0 ${
-                    isActive ? 'text-[#22D3EE]' : 'text-slate-300 hover:text-white'
+                  className={`flex min-h-[44px] items-center justify-between border-b border-[#DBEAFE]/70 text-sm font-medium last:border-b-0 ${
+                    isActive ? 'text-[#2563EB]' : 'text-[#334155] hover:text-[#2563EB]'
                   }`}
                 >
                   <span>{link.label}</span>
-                  {isActive && <span className="text-xs text-slate-500">Current</span>}
+                  {isActive && <span className="text-xs text-[#64748B]">Current</span>}
                 </a>
               );
             })}
@@ -143,7 +151,7 @@ export function Navbar() {
               href={PERSONAL_INFO.resumePath}
               download={PERSONAL_INFO.resumeFileName}
               onClick={() => setMobileOpen(false)}
-              className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#3B82F6] sm:hidden"
+              className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1D4ED8] sm:hidden"
             >
               Download Resume
             </a>

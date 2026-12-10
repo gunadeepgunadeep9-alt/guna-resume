@@ -37,13 +37,13 @@ export function NeuralCanvas() {
       canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const targetCount = Math.max(20, Math.min(48, Math.floor((width * height) / 26000)));
+      const targetCount = Math.max(18, Math.min(40, Math.floor((width * height) / 28000)));
       nodes = Array.from({ length: targetCount }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.28,
-        vy: (Math.random() - 0.5) * 0.28,
-        radius: Math.random() * 1.4 + 1.1,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: (Math.random() - 0.5) * 0.25,
+        radius: Math.random() * 1.5 + 1.4,
       }));
     };
 
@@ -66,12 +66,12 @@ export function NeuralCanvas() {
           const dy = a.y - b.y;
           const dist = Math.hypot(dx, dy);
           if (dist < maxDistance) {
-            const alpha = (1 - dist / maxDistance) * 0.16;
+            const alpha = (1 - dist / maxDistance) * 0.2;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(b.x, b.y);
             ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
-            ctx.lineWidth = 0.85;
+            ctx.lineWidth = 0.9;
             ctx.stroke();
           }
         }
@@ -80,7 +80,7 @@ export function NeuralCanvas() {
       for (const n of nodes) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.radius, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(34, 211, 238, 0.34)';
+        ctx.fillStyle = 'rgba(37, 99, 235, 0.22)';
         ctx.fill();
       }
 
@@ -108,7 +108,7 @@ export function NeuralCanvas() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full w-full opacity-75"
+      className="pointer-events-none absolute inset-0 h-full w-full opacity-90"
     />
   );
 }
